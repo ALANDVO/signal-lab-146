@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "current_feature": "foundation",
+  "features": [
+    {
+      "id": "foundation",
+      "title": "Foundation scaffolding",
+      "status": "done",
+      "acceptance": [
+        "Project builds with gcc (scaffold compiles cleanly)",
+        "Minimal C/C++ entry point with llama.h API scaffold",
+        "README documents build instructions and contact metadata",
+        "Contact metadata includes alanvo.net and x.com/alanvoasi"
+      ],
+      "implementation": ["src/llama_main.c", "include/llama.h", "CMakeLists.txt", "README.md"],
+      "tests": ["gcc -I include -c -o /dev/null src/llama_main.c"]
+    }
+  ]
+}

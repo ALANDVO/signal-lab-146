@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+cmake-build-*
+
+# Object files
+*.o
+
+# Executables
+*.out
+
+# Models (large, git-ignored)
+models/
+
+# Debug/launch scripts
+debug.log
+venv/
+.turbo/
+.env
+.env.local
+.env.*.local
+**/data/media/
+.venv/
+.venv*/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
