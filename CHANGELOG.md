@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.2.1 — work-in-progress checkpoint
+
+- Added `--version` flag to CLI that prints version from VERSION file
+- Project builds with gcc (scaffold compiles cleanly)
+- Minimal C/C++ entry point with llama.h API scaffold
+- README documents build instructions and contact metadata
+- Contact metadata includes alanvo.net and x.com/alanvoasi
+
 ## 1.2.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.

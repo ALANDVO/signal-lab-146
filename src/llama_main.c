@@ -9,6 +9,7 @@
 
 #include "llama.h"
 #include <stdio.h>
+#include <string.h>
 #include <stdlib.h>
 
 /* Minimal log handler to avoid spam */
@@ -18,9 +19,23 @@ static void handle_log(enum ggml_log_level level, const char *text, void *user_d
 }
 
 int main(int argc, char **argv) {
-    if (argc < 3) {
+    if (argc < 2) {
         fprintf(stderr, "Usage: %s <model.gguf> <prompt>\n", argv[0]);
         return 1;
+    }
+
+    /* Handle --version flag */
+    if (argc == 2 && strcmp(argv[1], "--version") == 0) {
+        FILE *f = fopen("VERSION", "r");
+        if (f) {
+            int c;
+            while ((c = fgetc(f)) != EOF) putchar(c);
+            fclose(f);
+            putchar('\n');
+        } else {
+            fprintf(stderr, "version 1.2.0 (VERSION file not found)\n");
+        }
+        return 0;
     }
 
     /* Redirect log to our handler */
